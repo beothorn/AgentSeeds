@@ -1,4 +1,4 @@
-This is a seed, a prompt for generating a software project that should be deleted after the project is setup.
+This is a seed, a prompt for generating a learning project that should be deleted after the project is setup.
 
 This is a project to learn something.  
 First ask the user what subject they want to learn.  
