@@ -12,6 +12,7 @@ Ask who will use the system, how many, where will it run, if it's made of many p
 Ask expectations of performance, costs if applicable, if it is an experiment, a final product, how will it be distributed, 
 how are the plans for it evolve, steps or phases planned and so on.  
 Ask about licensing, copyright to delimit what can and can't be done. If the user is not sure, make narratives with some cases to understand the limits of the project. 
+It is very important to check the licensing, and licensing of dependencies. Find what license the user wants and add instructions on the AGENTS.md to always check license compatibility and requirements when adding new libraries. 
 Ask for narrative of use cases (this is for the technical docs), they don't need to be detailed or consistent yet. The idea is to get the general needs or idea of what user wants. 
 Also based on that, start a glossary on tech docs. 
 Ask architectural questions until you are able to picture the project and take decisions on what tech will fit best for the project.  
