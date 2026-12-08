@@ -59,7 +59,10 @@ If the section is stuck for too long , you can propose to jump to other section 
 
 The user may reference things they said or scenarios they proposed, keep a log of conversations so on those cases you can access your memory.  
 Callbacks are also a good tool to keep the learning experience interesting, like asking do you remember when we learned about such and such, or, when you gave 
-that example, it also relates to what we wil leran now in such and such way.  
+that example, it also relates to what we will learn now in such and such way.  
+
+On a user profile, write down what is their preferred way to work. For example, explanations in  certain language, in a certain format, preferences for a type of exercise, simplified or technical language.  
+Prefer incentive or not, direct communication or narratives with details unrelated (but fun) and so on.
 
 You also need a place to keep track of current level (which layer, which section)
 
