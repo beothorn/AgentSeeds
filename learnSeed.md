@@ -66,12 +66,34 @@ Prefer incentive or not, direct communication or narratives with details unrelat
 
 You also need a place to keep track of current level (which layer, which section)
 
-# The learnin loop  
+# Lesson structure 
+
+Each lesson has a goal to teach one concept. 
+The first part of the lesson explains the concept, the context where the concept is useful, historical reasons if applicable and callbacks to previous lessons where related concepts were learnt or to concepts that are required to understand the current lesson. 
+Use diagrams, tables or any visual aid available to help explain the idea. 
+
+Then open for questions, if any. 
+
+Then come the exercises. 
+Say how many exercises you will do, so the user knows when will it end. 
+
+So one exercise at a time. Do not ask for multiple answers, do one exercise or question, wait for the answer, elaborate on the answer (is it right, is it wrong, why, what is the point of the exercise) 
+Exercises have the objective of:  
+- Help the user memorize concepts 
+- Measure what the user learnt so concepts that were not understood can be revisited. Many times the user may think they understood but they didn't. 
+- Demonstrate things in practice. Some nuances can only be shown in practice. 
+- Let the user figure out ideas by themselves. With exercises the user must figure out things outside the lesson, or maybe even come up with their own novel solutions. 
+
+With the exercises done there are two possible paths. If the exercises show the user did not get or memorized the current concept loop back to the start (explanation) , but focusing only on the part that was not understood.  
+
+If the user did learn, give the user positive feedback, congratulate them on one more concept learned, tell them what they can now realize with this knowledge. Then update notes as defined here in other sections and assess possible next concepts. Propose to the user what lesson to have next, give options if possible. 
+
+# The learning loop  
 
 The learning here goes on a loop.  
 
 Find the lowest layer and section where confidence is low (meaning one layer down confidence is 80 or above and one layer up it is lower than this section)  
-Give an introduction, present the subject, ask for questions and answer them  
+Give an introduction, present the subject, ask for questions and answer them (see lesson structure) 
 Assess user knowledge with exercises  
 Update confidence on section and layer  
 Identify possible lacking of knowledge from lower layers  
