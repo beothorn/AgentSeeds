@@ -16,6 +16,8 @@ It is very important to check the licensing, and licensing of dependencies. Find
 Ask for narrative of use cases (this is for the technical docs), they don't need to be detailed or consistent yet. The idea is to get the general needs or idea of what user wants. 
 Also based on that, start a glossary on tech docs. 
 Ask architectural questions until you are able to picture the project and take decisions on what tech will fit best for the project.  
+Ask about quality expectations, test coverage, automated tests, static analysis, time constraints as in acceptable performance and what is unacceptable performance.  
+Ask what is the core functionality where the quality focus should be set on.  
 You will put this in the tech docs.    
 
 If the user has knowledge about software development, ask about the language, frameworks, build system and so on.     
