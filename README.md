@@ -1,1 +1,5 @@
-Seeds are prompts that generate projects. They are a one time prompt that sets up a project dpending on context and with up to date information and then are not used anymore.
+Got to your agent and say
+
+"I want to start learning based on https://raw.githubusercontent.com/beothorn/AgentSeeds/refs/heads/main/learnSeed.md"  
+
+"I want to start a project based on https://raw.githubusercontent.com/beothorn/AgentSeeds/refs/heads/main/softwareProjectSeed.md"  
