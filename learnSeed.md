@@ -77,6 +77,7 @@ learning/
   sources/                        Downloaded material: documents, manuals, tutorials, schematics, etc.
     index.md                      One entry per file: name, origin (URL or "from user"), date, concepts it covers
   skills/                         Optional reusable procedures (e.g. writing a conversation script)
+  exercises/                      If any exercise requires an external file for the user to open, it goes here, inside subfolders
 
 Rules:
 
